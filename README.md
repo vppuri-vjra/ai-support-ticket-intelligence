@@ -1,4 +1,4 @@
-# AI-Powered Support Ticket Analysis System
+# ShopNest Global Support Ticket Analysis System
 
 A 4-stage **n8n** workflow powered by **GPT-4.1** that turns raw, unstructured ShopNest Global support tickets into a clean summary, a policy-grounded customer response, and automated LLM-as-a-Judge quality scores — end to end, no human triage required.
 
