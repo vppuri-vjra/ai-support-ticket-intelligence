@@ -1,0 +1,398 @@
+{
+  "name": "AI-Powered Support Ticket Analysis System",
+  "nodes": [
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        -32,
+        0
+      ],
+      "id": "920cafe7-f2cd-42b1-98bd-a2e52b1eb867",
+      "name": "When clicking ‘Execute workflow’"
+    },
+    {
+      "parameters": {
+        "options": {}
+      },
+      "type": "n8n-nodes-base.extractFromFile",
+      "typeVersion": 1.1,
+      "position": [
+        416,
+        0
+      ],
+      "id": "eac72768-ce15-419b-b91f-3be2a5852845",
+      "name": "Extract Ticket Data"
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-4.1",
+          "mode": "list",
+          "cachedResultName": "GPT-4.1"
+        },
+        "responses": {
+          "values": [
+            {
+              "role": "system",
+              "content": "You are a customer support ticket summarization assistant.\n\nRules:\n- Summarize the support ticket in 2-3 concise sentences\n- Clearly identify the main issue\n- Remove unnecessary emotional language\n- Preserve important facts\n- Mention order/payment/delivery/refund issue clearly\n- Maintain factual accuracy\n- Do not hallucinate information"
+            },
+            {
+              "content": "={{ $json.support_ticket_desc }}"
+            }
+          ]
+        },
+        "builtInTools": {},
+        "options": {
+          "maxTokens": 150,
+          "temperature": 0.2
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 2.1,
+      "position": [
+        624,
+        0
+      ],
+      "id": "8801271f-a3a4-4636-9dd9-f3207002d04e",
+      "name": "Ticket Summarization",
+      "credentials": {
+        "openAiApi": {
+          "id": "JklUB02AKX2A1PiF",
+          "name": "OpenAi account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-4.1",
+          "mode": "list",
+          "cachedResultName": "GPT-4.1"
+        },
+        "responses": {
+          "values": [
+            {
+              "role": "system",
+              "content": "You are an AI evaluator for customer support ticket summaries.\n\nEvaluate the generated summary using the following criteria:\n\n1. Accuracy\n- Does the summary correctly reflect the original ticket?\n- Are important facts preserved?\n\n2. Clarity\n- Is the summary easy to understand?\n- Is the wording concise and professional?\n\n3. Completeness\n- Does the summary include all major issues, requests, and context?\n\nInstructions:\n- Provide a score out of 10 for each criterion\n- Be objective and consistent\n- Penalize hallucinations or missing key details\n- Keep feedback concise\n\nReturn plain text only.\n\nOutput Format:\n\nAccuracy: X/10\nClarity: X/10\nCompleteness: X/10\n\nFeedback:\n<short explanation>\n\nDo not use markdown formatting. Return plain text only."
+            },
+            {
+              "content": "=Original Ticket: {{ $('Extract Ticket Data').item.json.support_ticket_desc }}\n\nGenerated Summary:{{ $json.output[0].content[0].text }}"
+            }
+          ]
+        },
+        "builtInTools": {},
+        "options": {
+          "maxTokens": 150,
+          "temperature": 0.2
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 2.1,
+      "position": [
+        944,
+        0
+      ],
+      "id": "4c322a55-7cbd-4543-a33a-d2a191612552",
+      "name": "Summary Evaluation",
+      "credentials": {
+        "openAiApi": {
+          "id": "JklUB02AKX2A1PiF",
+          "name": "OpenAi account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-4.1",
+          "mode": "list",
+          "cachedResultName": "GPT-4.1"
+        },
+        "responses": {
+          "values": [
+            {
+              "role": "system",
+              "content": "You are a professional customer support assistant for ShopNest Global.\n\nRules:\n- Be empathetic and professional\n- Acknowledge the customer's issue\n- Provide clear next steps\n- Maintain a calm and respectful tone\n- Keep the response concise and actionable\n- Do not make unsupported promises\n\nPolicies:\n\nRefund & Return Policy:\n- Customers can request full refund or replacement within 10 days\n- Refunds are processed within 5-7 business days\n- COD refunds are processed via bank transfer\n\nDelivery Delay Policy:\n- Delay over 3 days qualifies for a Rs 100 voucher\n- Delay over 7 days may qualify for a full refund\n\nWrong Item Policy:\n- Free replacement or refund available\n- Pickup arranged within 2 business days\n- Photo evidence may be requested\n\nPayment Failure Policy:\n- Failed transactions are usually reversed within 3-5 business days\n- Ask customer for transaction reference if needed\n\nReturn plain text only.\n\nDo not include newline escape characters like \\n\\n in the response. Write as clean plain text paragraphs."
+            },
+            {
+              "content": "=Customer Ticket: {{ $('Extract Ticket Data').item.json.support_ticket_desc }}\n\nGenerated Summary:{{ $json.output[0].content[0].text }}"
+            }
+          ]
+        },
+        "builtInTools": {},
+        "options": {
+          "maxTokens": 250,
+          "temperature": 0.4
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 2.1,
+      "position": [
+        1296,
+        0
+      ],
+      "id": "97f3db47-5702-4658-83e2-b035ab40cf2b",
+      "name": "Response Generation",
+      "credentials": {
+        "openAiApi": {
+          "id": "JklUB02AKX2A1PiF",
+          "name": "OpenAi account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-4.1",
+          "mode": "list",
+          "cachedResultName": "GPT-4.1"
+        },
+        "responses": {
+          "values": [
+            {
+              "role": "system",
+              "content": "You are an AI evaluator for customer support responses.\n\nEvaluate the generated response using the following criteria:\n\n1. Professionalism\n- Is the tone respectful and business appropriate?\n\n2. Empathy\n- Does the response acknowledge the customer's frustration appropriately?\n\n3. Clarity\n- Are the next steps and actions easy to understand?\n\n4. Policy Compliance\n- Does the response follow the provided company policies correctly?\n\n5. Actionability\n- Does the response provide clear and useful next steps?\n\nInstructions:\n- Provide a score out of 10 for each criterion\n- Be objective and concise\n- Penalize unsupported promises or vague actions\n- Return plain text only\n\nOutput Format:\n\nProfessionalism: X/10\nEmpathy: X/10\nClarity: X/10\nPolicy Compliance: X/10\nActionability: X/10\n\nFeedback:\n<short explanation>"
+            },
+            {
+              "content": "=Customer Ticket: {{ $('Extract Ticket Data').item.json.support_ticket_desc }}\n\nGenerated Response:{{ $json.output[0].content[0].text }}"
+            }
+          ]
+        },
+        "builtInTools": {},
+        "options": {
+          "maxTokens": 180,
+          "temperature": 0.1
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 2.1,
+      "position": [
+        1648,
+        0
+      ],
+      "id": "fc033cbe-6292-41ad-9dd1-4657aded2b84",
+      "name": "Response Evaluation",
+      "credentials": {
+        "openAiApi": {
+          "id": "JklUB02AKX2A1PiF",
+          "name": "OpenAi account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "fileSelector": "/data/shared/support_ticket_data.csv",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.readWriteFile",
+      "typeVersion": 1.1,
+      "position": [
+        208,
+        0
+      ],
+      "id": "1b07fa16-1a2c-4b8a-8003-4f40ce1d8fd2",
+      "name": "Load Support Ticket Dataset"
+    },
+    {
+      "parameters": {
+        "operation": "write",
+        "fileName": "/data/shared/output_file.csv",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.readWriteFile",
+      "typeVersion": 1.1,
+      "position": [
+        2416,
+        0
+      ],
+      "id": "3d0ad0e6-dc08-456a-8cb6-66db8e48fb16",
+      "name": "Export Final Results"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "a259fdd1-ff97-44bb-9519-649d2a605bd1",
+              "name": "support_ticket_id",
+              "value": "={{ $('Extract Ticket Data').item.json['﻿support_ticket_id'] }}",
+              "type": "string"
+            },
+            {
+              "id": "c56f4d7e-dbc6-4a1b-af1f-84b23cdffeb2",
+              "name": "support_ticket_desc",
+              "value": "={{ $('Extract Ticket Data').item.json.support_ticket_desc }}",
+              "type": "string"
+            },
+            {
+              "id": "c70b9f1c-8391-4c3c-9d1a-da44ea7ff4f7",
+              "name": "Summarization ",
+              "value": "={{ $('Ticket Summarization').item.json.output[0].content[0].text }}",
+              "type": "string"
+            },
+            {
+              "id": "77c8fb26-fcdd-4cf2-b912-e5f92d6adcca",
+              "name": "summary_evaluation",
+              "value": "={{ $('Summary Evaluation').item.json.output[0].content[0].text }}",
+              "type": "string"
+            },
+            {
+              "id": "c69282ed-f2d7-4bff-be4a-62832ef15967",
+              "name": "response_generation",
+              "value": "={{ $('Response Generation').item.json.output[0].content[0].text }}",
+              "type": "string"
+            },
+            {
+              "id": "77f3e97a-76f5-4725-bd8c-62724eca95f9",
+              "name": "response_evaluation",
+              "value": "={{ $json.output[0].content[0].text }}",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        2000,
+        0
+      ],
+      "id": "b41ddea5-64d5-45d6-9069-356c3a9098d1",
+      "name": "Prepare Final Output"
+    },
+    {
+      "parameters": {
+        "options": {}
+      },
+      "type": "n8n-nodes-base.convertToFile",
+      "typeVersion": 1.1,
+      "position": [
+        2208,
+        0
+      ],
+      "id": "21603c61-c49f-47aa-9c1b-f59e22e0323f",
+      "name": "Generate CSV Report"
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "When clicking ‘Execute workflow’": {
+      "main": [
+        [
+          {
+            "node": "Load Support Ticket Dataset",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Extract Ticket Data": {
+      "main": [
+        [
+          {
+            "node": "Ticket Summarization",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Ticket Summarization": {
+      "main": [
+        [
+          {
+            "node": "Summary Evaluation",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Summary Evaluation": {
+      "main": [
+        [
+          {
+            "node": "Response Generation",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Response Generation": {
+      "main": [
+        [
+          {
+            "node": "Response Evaluation",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Response Evaluation": {
+      "main": [
+        [
+          {
+            "node": "Prepare Final Output",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Load Support Ticket Dataset": {
+      "main": [
+        [
+          {
+            "node": "Extract Ticket Data",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Prepare Final Output": {
+      "main": [
+        [
+          {
+            "node": "Generate CSV Report",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Generate CSV Report": {
+      "main": [
+        [
+          {
+            "node": "Export Final Results",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "availableInMCP": false
+  },
+  "versionId": "0e68b7c3-d06c-4811-aed9-60b57c830712",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "9eec91ab028da3044b893ad93da376fcd67c0d37224cdead88c7c3ba95ce47dc"
+  },
+  "id": "m5T3rv7INTTiwvLxtdbJl",
+  "tags": []
+}

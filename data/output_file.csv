@@ -1,0 +1,425 @@
+﻿support_ticket_id,support_ticket_desc,Summarization ,summary_evaluation,response_generation,response_evaluation
+1,"I cannot believe the level of service I have received. I have been a loyal ShopNest customer since 2020 and have spent thousands of dollars on this platform. I have recommended ShopNest to everyone I know - my coworkers, my neighbors, my entire book club. I have never once filed a complaint or asked for anything special. I always leave five star reviews and I tip delivery drivers generously. And THIS is how you treat your most loyal customers? I am beyond frustrated. I spent over three hours today trying to reach your support team and not a single person gave me a straight answer. Your chatbot is completely useless, your email support is nonexistent, and your phone line had a 40 minute hold time. I have screenshots of every single interaction. I will be filing a complaint with the Better Business Bureau if this is not resolved by end of day. Anyway. Order SNX-4421 for a Bosch dishwasher. Delivered wrong model. Want replacement.","The customer received the wrong model of Bosch dishwasher for order SNX-4421 and is requesting a replacement. They experienced significant difficulty reaching support through multiple channels, including long hold times and unhelpful responses. The main issue is the incorrect delivery and the need for the correct item to be sent.","Accuracy: 9/10
+Clarity: 10/10
+Completeness: 9/10
+
+Feedback:
+The summary accurately captures the main issue (wrong dishwasher model, request for replacement) and the customer's frustration with support channels. It omits the explicit threat to file a BBB complaint and the customer's long-term loyalty, which are relevant context for urgency and sentiment. The summary is clear and professionally worded.","Thank you for reaching out and sharing your experience. I sincerely apologize for the frustration and inconvenience you’ve faced, especially given your long-standing loyalty to ShopNest. I understand how disappointing it must be to receive the wrong model after all your trust and support.
+
+To resolve this, we will arrange a free pickup of the incorrect dishwasher within 2 business days and process a replacement for the correct model. Could you please reply with a photo of the received item and its packaging? This will help us expedite the process.
+
+Thank you for your patience. We are committed to making this right for you.","Professionalism: 9/10  
+Empathy: 9/10  
+Clarity: 9/10  
+Policy Compliance: 8/10  
+Actionability: 9/10  
+
+Feedback:  
+The response is professional and empathetic, acknowledging the customer's frustration and loyalty. The next steps are clear and actionable, requesting a photo to expedite the replacement. However, the promise of a free pickup and replacement may not be fully compliant with company policy unless explicitly allowed, so a slight deduction is warranted. Overall, the response is strong but should ensure all actions align with official procedures."
+2,"Ord SNX-8902 ACH debit failed at checkout, tried 2x. CC also declined. PayPal unavail for this item. Need NDD before the 15th. Card limit confirmed ok but txn still failing. Pls check PG logs and escalate. Alt PMT: can store credit from prev RMA be applied to this order? ASAP.","The customer is unable to complete payment for order SNX-8902 as both ACH debit and credit card transactions failed, and PayPal is not available for this item. They require next-day delivery before the 15th and request investigation of payment gateway logs and escalation. The customer also asks if store credit from a previous RMA can be applied as an alternative payment method.","Accuracy: 10/10
+Clarity: 10/10
+Completeness: 10/10
+
+Feedback:
+The summary accurately captures all key details from the original ticket, including the failed payment attempts, PayPal unavailability, delivery urgency, request for payment gateway log investigation and escalation, and inquiry about using store credit. The wording is clear, concise, and professional. No important information is missing or misrepresented.","Thank you for reaching out and sharing the details of your payment issue with order SNX-8902. I understand how important it is for you to receive your order with next day delivery before the 15th, and I apologize for the trouble you've experienced at checkout. 
+
+To assist you further, I will escalate your case to our payment gateway team for a detailed review of the failed ACH and credit card transactions. If you have a transaction reference number for either attempt, please share it to help us investigate more quickly. 
+
+Regarding your store credit from a previous RMA, yes, we can apply it to your current order. Please confirm the amount or share your RMA reference so we can process this right away.
+
+We appreciate your patience and will update you as soon as we have more information or if any further action is needed from your side.","Professionalism: 10/10  
+Empathy: 9/10  
+Clarity: 9/10  
+Policy Compliance: 10/10  
+Actionability: 9/10  
+
+Feedback:  
+The response is professional and respectful throughout. It acknowledges the urgency and frustration of the customer, though a slightly stronger empathetic statement could be included. The next steps are clear: escalation to the payment gateway team and instructions for applying store credit. The response adheres to policy by not making unsupported promises and requests necessary information. Actionability is strong, but could be improved by specifying expected timelines for follow-up."
+3,not working. please help.,"The customer reports that a product or service is not functioning as expected and requests assistance. No additional details about the specific issue, order, or payment are provided. Further information from the customer may be needed to resolve the issue.","Accuracy: 10/10
+Clarity: 10/10
+Completeness: 9/10
+
+Feedback:
+The summary accurately reflects the vague nature of the original ticket and notes the lack of detail. It is clear and professional. However, it could explicitly mention that the original message was simply ""not working. please help."" for full completeness.","Thank you for reaching out and letting us know you’re experiencing an issue. I understand how frustrating this must be. Could you please provide more details about the problem you’re facing, such as the product name, order number, and a brief description of what’s not working? This will help us assist you more effectively. We’re here to help and will resolve this as quickly as possible once we have more information.","Professionalism: 10/10  
+Empathy: 9/10  
+Clarity: 9/10  
+Policy Compliance: 10/10  
+Actionability: 9/10  
+
+Feedback:  
+The response is polite and professional, acknowledges the customer's frustration, and clearly requests the necessary information to proceed. It avoids unsupported promises and aligns with standard support policies. The only minor deduction is for slightly generic empathy and actionability, as it could specify what will happen after receiving the requested details."
+4,"Okay so I have genuinely had it with this company. Every single time I place an order something goes wrong. Last month it was a delayed delivery. The month before that it was a damaged product. Before that it was a wrong item sent. I have contacted support so many times I have lost count. Every single time I am told the issue will be resolved within 24 to 48 hours and it never is. I sit and wait and absolutely nothing happens. Then I have to follow up again and I get another sorry for the inconvenience. Sorry does not fix anything. I work full time and I do not have the bandwidth to keep chasing a company for basic service delivery. My colleagues have been telling me to switch platforms and honestly I am starting to think they are right. Order #SNX-9021, KitchenAid stand mixer, payment charged twice for the same order. Need one charge reversed immediately.","The customer reports repeated issues with their orders, including delayed deliveries, damaged products, and incorrect items. For order #SNX-9021 (KitchenAid stand mixer), they were charged twice and are requesting an immediate reversal of the duplicate payment. The customer is frustrated with the lack of timely resolution and frequent need for follow-up.","Accuracy: 10/10
+Clarity: 10/10
+Completeness: 10/10
+
+Feedback:
+The summary accurately reflects all key points from the original ticket, including the history of repeated issues, specific details about the current order and double charge, and the customer's frustration with ongoing poor service and lack of timely resolution. The wording is clear, concise, and professional, and all major issues and context are included.","Thank you for sharing your experience, and I sincerely apologize for the repeated issues and frustration you’ve faced with your orders. I understand how disappointing and time-consuming this has been, especially with your busy schedule. Regarding your current order #SNX-9021 and the double payment, I will prioritize this matter for you. Please provide the transaction reference or a screenshot of both charges so I can escalate the reversal request to our payments team. Once received, we will ensure the extra charge is reversed within 3-5 business days. Thank you for your patience, and I will personally monitor your case to ensure you receive timely updates.","Professionalism: 9/10  
+Empathy: 9/10  
+Clarity: 8/10  
+Policy Compliance: 7/10  
+Actionability: 8/10  
+
+Feedback:  
+The response is professional and empathetic, acknowledging the customer's frustration and time constraints. The next steps are mostly clear, requesting specific information to proceed. However, the promise to ""personally monitor your case"" may not be supported by company policy, and the assurance of a 3-5 business day reversal could be risky if not guaranteed by policy. The response could be improved by referencing standard procedures and avoiding personal promises unless explicitly allowed."
+5,refund not received,The customer reports that they have not received their refund. They are requesting an update on the status of the refund.,"Accuracy: 9/10
+Clarity: 10/10
+Completeness: 8/10
+
+Feedback:
+The summary accurately reflects the main issue and is clear and concise. However, it could be more complete by specifying any relevant details such as the refund amount, date of request, or order reference if provided in the original ticket.","Thank you for reaching out about your refund. I understand how important this is for you. Refunds are usually processed within 5-7 business days. To assist you further, could you please provide your order number and the date you requested the refund? This will help us check the status and resolve the issue as quickly as possible. Thank you for your patience.","Professionalism: 10/10  
+Empathy: 9/10  
+Clarity: 10/10  
+Policy Compliance: 10/10  
+Actionability: 10/10  
+
+Feedback:  
+The response is polite and business-appropriate, acknowledges the customer's concern, and clearly explains the next steps. It follows standard refund policy information and requests necessary details to proceed. A slightly stronger acknowledgment of the customer's frustration could improve empathy."
+6,"Hi. I placed an order for a laptop. It is a Dell. I ordered it last Monday I think or maybe Tuesday. The order number is in my email somewhere - I believe it is SNX-3310 or maybe SNX-3130, I am not completely sure. Delivery came two days later which I thought was great. But when I opened the box the laptop would not turn on at all. I tried charging it for over an hour. Nothing. I tried a different charger I had at home. Still nothing. My roommate who works in IT also took a look and said it sounds like a hardware defect straight out of the box. The outer box also had a small dent on one corner but I am not sure if that is relevant. I want to return it and get a replacement. Or maybe a refund. I am honestly not sure which option makes more sense for me. Can someone advise? Also is there a home pickup option because I do not have easy access to a drop off location.","The customer received a Dell laptop (order number possibly SNX-3310 or SNX-3130) that would not power on upon delivery, despite multiple charging attempts and troubleshooting. There was also a small dent on the outer box. The customer is requesting advice on whether to pursue a replacement or refund and inquires about the possibility of a home pickup for the return, as they cannot easily access a drop-off location.","Accuracy: 10/10
+Clarity: 10/10
+Completeness: 10/10
+
+Feedback:
+The summary accurately reflects all key details from the original ticket, including the product, order number uncertainty, delivery timeline, troubleshooting steps, physical box damage, and the customer's requests for advice and home pickup. The wording is clear, concise, and professional. No important information is missing or misrepresented.","Thank you for reaching out and explaining your situation. I’m sorry to hear that your new Dell laptop is not working and arrived with a damaged box. I understand how disappointing this must be.
+
+You are eligible for a free replacement or a full refund since the item arrived defective and you reported it within the return window. You can choose whichever option suits you best—either a replacement laptop or a refund. If you’re unsure, we can start the process and you can confirm your preference.
+
+We will arrange a home pickup for the laptop within 2 business days, so you do not need to visit a drop-off location. For our records, could you please reply with a clear photo of the laptop and the damaged box? This will help us process your request faster.
+
+Once you confirm whether you’d like a replacement or refund, we’ll guide you through the next steps. If you need help deciding, let us know your concerns and we can advise further. Thank you for your patience—we’re here to help resolve this quickly for you.","Professionalism: 10/10  
+Empathy: 10/10  
+Clarity: 9/10  
+Policy Compliance: 8/10  
+Actionability: 9/10  
+
+Feedback:  
+The response is professional and empathetic, clearly acknowledging the customer's frustration and offering support. The next steps are mostly clear, requesting photos and offering both refund and replacement options. However, the response assumes eligibility for home pickup and a free replacement/refund without confirming the order number or checking policy details, which could be a compliance issue. It would be better to confirm the order details first before promising specific actions."
+7,ORDER SNX-6612 DELIVERED WRONG ITEM. I ORDERED NIKE RUNNING SHOES SIZE 11 AND THEY SENT SOME RANDOM SANDAL I HAVE NEVER EVEN HEARD OF. THIS IS THE THIRD WRONG ITEM THIS MONTH. I WANT MY SHOES OR A FULL REFUND. ALSO WHY IS THERE NO DIRECT PHONE NUMBER - YOUR CHATBOT IS COMPLETELY USELESS AND I AM DONE WITH IT.,"The customer received the wrong item for order SNX-6612, receiving sandals instead of the ordered Nike running shoes in size 11. This is the third incorrect delivery this month, and the customer is requesting either the correct shoes or a full refund. The customer also expressed frustration with the lack of direct phone support.","Accuracy: 10/10
+Clarity: 10/10
+Completeness: 9/10
+
+Feedback:
+The summary accurately reflects the ticket, preserving all key facts and requests. It is clear, concise, and professional. However, it omits the customer's specific complaint about the chatbot being ""useless,"" which is a notable aspect of their frustration with support. Including this would improve completeness.","Thank you for reaching out and sharing your experience. I’m very sorry for the repeated inconvenience with your orders and for the frustration caused by our support options. I understand how disappointing it is to receive the wrong item, especially multiple times.
+
+To resolve this quickly, we can arrange a free pickup of the incorrect sandals within 2 business days and offer you either a replacement pair of Nike running shoes (size 11) or a full refund. Please reply with a clear photo of the item you received so we can process your request right away.
+
+Regarding your feedback about our chatbot and the lack of a direct phone number, I’ve noted your concerns and will share them with our team for improvement.
+
+Once we receive your photo, we’ll move forward with your preferred solution. Thank you for your patience.","Professionalism: 10/10  
+Empathy: 9/10  
+Clarity: 10/10  
+Policy Compliance: 10/10  
+Actionability: 9/10  
+
+Feedback:  
+The response is professional and acknowledges the customer's frustration, especially regarding repeated issues and support limitations. The next steps are clear and actionable, requesting a photo to proceed. Policy is followed by offering a replacement or refund after verification. Slightly more explicit assurance about resolving the issue after the photo is received would improve actionability and empathy."
+8,"Hello, good morning. I hope this message finds you well. I am reaching out today regarding a small matter pertaining to a recent order of mine. I do not wish to be a burden and I fully understand how busy your team must be. I simply wanted to follow up when you have a free moment as I have been waiting for a little while now. I appreciate everything your team does and I am grateful for your time. Warm regards.","The customer is following up on the status of a recent order, indicating they have been waiting for some time. No specific details about the order, payment, delivery, or refund were provided. The main issue is a request for an update on their order status.","Accuracy: 10/10
+Clarity: 10/10
+Completeness: 10/10
+
+Feedback:
+The summary accurately captures the customer's polite follow-up regarding their recent order and notes the lack of specific details. It is clear, concise, and includes all relevant context from the original ticket.","Thank you for your kind message and understanding. I’m sorry to hear you’ve been waiting for your order. To assist you further, could you please provide your order number or any additional details? Once I have that information, I’ll check the status right away and update you on the next steps. We appreciate your patience and are here to help.","Professionalism: 10/10  
+Empathy: 9/10  
+Clarity: 10/10  
+Policy Compliance: 10/10  
+Actionability: 10/10  
+
+Feedback:  
+The response is polite, professional, and acknowledges the customer's wait, showing empathy. It clearly requests the necessary information to proceed and outlines the next steps. No unsupported promises are made, and the response aligns with standard support policies. A slightly more explicit acknowledgment of the customer's patience could improve empathy."
+9,"hey so my package still hasnt shown up, its been like a week maybe more? the app says delivered but nothing came. checked with my neighbor and they didnt see anything either. pretty annoyed honestly. can someone look into this and either resend or refund me thanks","The customer reports that their package is marked as delivered in the app, but they have not received it after more than a week. They have confirmed with their neighbor that the package was not received. The customer requests an investigation and either a reshipment or a refund.","Accuracy: 10/10
+Clarity: 10/10
+Completeness: 10/10
+
+Feedback:
+The summary accurately reflects all key details from the original ticket, including the delivery status, timeframe, neighbor check, and the customer's request for action. The wording is clear, concise, and professional, and all major issues and requests are included.","I'm really sorry to hear that your package hasn't arrived, especially since the app shows it as delivered. I understand how frustrating this must be. Since it's been over a week and you haven't received your order, I'll start an investigation with our delivery partner right away. In the meantime, could you please confirm your order number? Once we verify the issue, you can choose between a full refund or a replacement. Thank you for your patience—I'll make sure this is resolved as quickly as possible.","Professionalism: 10/10  
+Empathy: 10/10  
+Clarity: 9/10  
+Policy Compliance: 8/10  
+Actionability: 9/10  
+
+Feedback:  
+The response is professional and empathetic, clearly acknowledging the customer's frustration. The next steps are mostly clear, requesting the order number and explaining the investigation process. However, it prematurely promises a refund or replacement before confirming eligibility per company policy, which slightly affects policy compliance. The action requested (order number confirmation) is actionable and useful."
+10,"I want to be very clear about how disappointed I am with this entire experience. Two full weeks. Two weeks and I have received nothing but conflicting information and broken promises. I have called four separate times. Each agent told me something completely different. First it was a warehouse backlog. Then it was a carrier issue. Then I was told my address was incomplete - which is absolutely false because I have received over a dozen previous orders at this exact address without any issue whatsoever. I even emailed a screenshot of my confirmed address and was still told it was incorrect. The level of disorganization here is genuinely shocking. I have already contacted my state's consumer protection office and I am keeping a full record of every interaction. Order SNX-2201, Bose noise cancelling headphones, still not delivered after 14 days. Tracking has been frozen since day three.","The customer’s order SNX-2201 for Bose noise cancelling headphones has not been delivered after 14 days, with tracking status unchanged since the third day. The customer has received conflicting explanations from support, including warehouse backlog, carrier issues, and an alleged address problem, despite the address being previously used successfully. The customer has contacted their state’s consumer protection office due to the unresolved delivery issue.","Accuracy: 10/10
+Clarity: 10/10
+Completeness: 10/10
+
+Feedback:
+The summary accurately reflects all key points from the original ticket, including the order details, delivery delay, conflicting information from support, the address dispute, and the customer’s escalation to a consumer protection office. The wording is clear, concise, and professional, and no important details are omitted or misrepresented.","Thank you for sharing your experience and I sincerely apologize for the frustration and inconvenience caused. I understand how disappointing it is to wait this long without clear answers, especially after multiple contacts and assurances. Your concerns about the conflicting information and the address issue are completely valid, and I appreciate you providing all the details.
+
+Since your order SNX-2201 has been delayed for over 14 days and the tracking has not updated since day three, you are eligible for a full refund as per our policy. Please let me know if you would prefer a refund or a replacement for your Bose noise cancelling headphones. If you choose a refund and paid via Cash on Delivery, we will need your bank details to process the transfer. Additionally, you qualify for a Rs 100 voucher for the delivery delay, which will be sent to your email.
+
+Once you confirm your preference, I will ensure the request is processed immediately and keep you updated at every step. Thank you for your patience, and again, I am truly sorry for the trouble you’ve experienced.","Professionalism: 10/10  
+Empathy: 9/10  
+Clarity: 10/10  
+Policy Compliance: 10/10  
+Actionability: 10/10  
+
+Feedback:  
+The response is professional and respectful throughout. It acknowledges the customer's frustration and validates their concerns, showing strong empathy. The next steps are clearly outlined, offering both refund and replacement options, and specifying what is needed for a refund. The response adheres to policy by offering compensation and explaining the process. All actions are actionable and specific, with no unsupported promises or vague statements. The only minor deduction is for not directly addressing the customer's mention of contacting consumer protection, which could have been acknowledged for completeness."
+11,"Payment gateway returning a 502 error at checkout. Tried incognito mode, cleared cache, tested on two different browsers, issue persists. My Visa debit card is showing a pre-authorization hold of $89.99 but the order was never confirmed and no order ID was generated. Transaction reference from my bank statement is TXN8821047. Is this a gateway timeout on your end or a merchant-side failure? I need either an order confirmation or the pre-auth hold released within 24 hours otherwise I will dispute the charge with my bank.","The customer is experiencing a 502 error from the payment gateway at checkout, preventing order completion. Despite multiple troubleshooting steps, their Visa debit card shows a pre-authorization hold of $89.99, but no order confirmation or order ID was generated. They request either order confirmation or release of the pre-authorization hold (TXN8821047) within 24 hours, or they will dispute the charge with their bank.","Accuracy: 10/10
+Clarity: 10/10
+Completeness: 10/10
+
+Feedback:
+The summary accurately captures all key details from the original ticket, including the error, troubleshooting steps, payment hold, lack of order confirmation, transaction reference, and the customer's request and deadline. The wording is clear, concise, and professional. No important information is missing or misrepresented.","Thank you for bringing this to our attention and for providing detailed information. I understand how frustrating it is to see a payment hold without an order confirmation. Based on your description, it appears the transaction did not complete on our system, and no order was generated. The 502 error suggests a possible gateway timeout.
+
+Rest assured, we will investigate this with our payment provider using the transaction reference TXN8821047. Typically, pre-authorization holds for failed payments are reversed within 3-5 business days. If the hold does not release within this timeframe, please let us know so we can escalate the issue further.
+
+You do not need to take any additional action at this time, but we recommend monitoring your bank account for the reversal. If you have any further concerns or do not see the funds released within 5 business days, please reply to this message, and we will prioritize your case. Thank you for your patience and understanding.","Professionalism: 10/10  
+Empathy: 9/10  
+Clarity: 9/10  
+Policy Compliance: 10/10  
+Actionability: 8/10  
+
+Feedback:  
+The response is professional and acknowledges the customer's frustration. It clearly explains the likely cause and standard process for pre-authorization holds, aligning with typical payment policies. Next steps are mostly clear, but the response could be improved by offering to proactively follow up or providing a direct escalation path if the customer needs faster resolution, given their 24-hour request."
+12,So I was just browsing the app and added a few things to my cart and then I figured why not just go ahead and order and so I did and I got a confirmation email right away which was great and I was pretty excited and then the next day I checked the app and it said processing and then the day after that it still said processing and now it has been almost five days and it is still just sitting there saying processing and my friend said maybe the item went out of stock but then why did you even let me complete the order and charge my card and also that money is just tied up now and what if I need it for something else and I have ordered from here before with no issues so I really do not know what is different this time,"The customer placed an order, received a confirmation email, and noticed the order status has remained ""processing"" for almost five days. Their card has been charged, but the order has not shipped, and they are concerned the item may be out of stock. The customer is seeking clarification on the delay and is concerned about the funds being held.","Accuracy: 9/10
+Clarity: 10/10
+Completeness: 9/10
+
+Feedback:
+The summary accurately reflects the main points of the ticket, including the order status, payment, and concerns about delays and funds. It is clear and professionally worded. However, it omits the customer's mention of previous successful orders, which provides helpful context about their expectations and experience.","Thank you for reaching out and sharing your experience. I understand how frustrating it is to see your order stuck in processing for almost five days, especially when previous orders went smoothly. I apologize for the inconvenience this delay has caused. Sometimes, unexpected stock or system issues can cause such delays, but you should not have been charged if the item was unavailable.
+
+Since your order has been processing for over three days, you are eligible for a Rs 100 voucher as a gesture of apology. If the delay extends beyond seven days, you may also request a full refund. If you would like to proceed with a refund or need an update on your order status, please reply with your order number, and I will prioritize your request. Thank you for your patience, and I’m here to help resolve this as quickly as possible.","Professionalism: 9/10  
+Empathy: 9/10  
+Clarity: 8/10  
+Policy Compliance: 7/10  
+Actionability: 8/10  
+
+Feedback:  
+The response is polite and acknowledges the customer's frustration well. It clearly explains possible reasons for the delay and offers next steps. However, the mention of a Rs 100 voucher and the refund policy may not be supported by company policy unless explicitly stated, which affects policy compliance. The instructions for the customer to reply with their order number are actionable, but the process for the voucher and refund could be more clearly outlined."
+13,Order SNX-8833 not delivered. Seven days past estimated delivery date. No update in the app. Requesting a full refund.,"The customer reports that order SNX-8833 has not been delivered, despite being seven days past the estimated delivery date. There have been no updates provided in the app. The customer is requesting a full refund.","Accuracy: 10/10
+Clarity: 10/10
+Completeness: 10/10
+
+Feedback:
+The summary accurately and concisely reflects all key details from the original ticket, including the order number, delivery delay, lack of updates, and refund request. No information is missing or misrepresented.","Thank you for reaching out and bringing this to our attention. I apologize for the delay and the lack of updates regarding your order SNX-8833. Since it has been over seven days past the estimated delivery date, you are eligible for a full refund as per our policy. I will initiate the refund process for you right away. The refund will be processed within 5-7 business days. If you paid by Cash on Delivery, we will contact you shortly to collect your bank details for the transfer. Thank you for your patience, and please let us know if you have any further questions.","Professionalism: 10/10  
+Empathy: 9/10  
+Clarity: 10/10  
+Policy Compliance: 10/10  
+Actionability: 10/10  
+
+Feedback:  
+The response is professional and business-appropriate, clearly apologizing for the inconvenience and delay. It acknowledges the customer's frustration and explains the refund process in detail, including timelines and steps for different payment methods. The actions are clear, policy-compliant, and actionable, with no unsupported promises or vague statements. A slightly more personalized empathy statement could improve the score further."
+14,i orderd a lenovo latop order no SNX-441 it arived yestrday but the charjer is mising from the box. i ned the charjer sent asap or i will rtrn the hole thing. pls do smthing quick its for wrk,"The customer received Lenovo laptop order SNX-441, but the charger was missing from the box. They request that the charger be sent as soon as possible, otherwise they will return the entire order. The laptop is needed for work.","Accuracy: 10/10
+Clarity: 10/10
+Completeness: 10/10
+
+Feedback:
+The summary accurately reflects all key details from the original ticket, including the missing charger, urgency, potential return, and the work-related need. The wording is clear, concise, and professional, with no missing or incorrect information.","Thank you for bringing this to our attention. I apologize for the inconvenience of receiving your Lenovo laptop without the charger, especially when you need it for work. We can arrange to send you the missing charger as a free replacement. To help us process this quickly, could you please share a photo of the items you received in the box? Once we receive the photo, we will arrange for the charger to be sent out as soon as possible. If you prefer a return instead, please let us know and we will guide you through the process. Thank you for your patience.","Professionalism: 9/10  
+Empathy: 9/10  
+Clarity: 10/10  
+Policy Compliance: 10/10  
+Actionability: 10/10  
+
+Feedback:  
+The response is professional and empathetic, acknowledging the inconvenience and urgency. It clearly explains the next steps (requesting a photo for verification) and offers both a replacement or return, aligning with standard policies. The only minor deduction is for slightly formal language that could be softened further, but overall, the reply is clear, actionable, and policy-compliant."
+15,😡😡 WORST EXPERIENCE EVER ordered 10 days ago still NOTHING!! tracking has said out for delivery for THREE days straight 🤦 called support twice zero help agent was rude asked for a supervisor and was told not available 😤 order SNX-7721 OnePlus phone NEED IT NOW or CANCEL and FULL REFUND 💸💸,"The customer reports that order SNX-7721 (OnePlus phone) has been marked ""out for delivery"" for three days without arrival, despite being placed 10 days ago. Previous calls to support did not resolve the issue, and the customer was unable to speak with a supervisor. The customer requests immediate delivery or a full cancellation and refund.","Accuracy: 10/10
+Clarity: 10/10
+Completeness: 10/10
+
+Feedback:
+The summary accurately captures all key details from the original ticket, including the order number, product, delivery delay, failed support interactions, and the customer's request. The wording is clear, concise, and professional, and no important facts are omitted.","I’m very sorry for the frustration and inconvenience caused by the delay and your experience with our support team. I understand how important this order is to you. Since your order SNX-7721 has been delayed for over 7 days, you are eligible for a full refund or you may choose to wait for delivery. Please let me know your preference, and I will process your request right away. If you choose a refund, it will be completed within 5-7 business days. Additionally, you qualify for a Rs 100 voucher for the delivery delay. Thank you for bringing this to our attention, and I appreciate your patience.","Professionalism: 9/10  
+Empathy: 9/10  
+Clarity: 9/10  
+Policy Compliance: 8/10  
+Actionability: 9/10  
+
+Feedback:  
+The response is professional and empathetic, acknowledging the customer's frustration and delay. Next steps are clear, offering a choice between refund or waiting, and specifying refund timelines. However, the mention of a Rs 100 voucher is not supported by the ticket or referenced policy, which slightly impacts policy compliance. The response could also briefly address the complaint about the rude agent and supervisor unavailability. Overall, the reply is actionable and easy to understand."
+16,"To Whom It May Concern, I am writing this formal communication to bring to your attention a matter of considerable concern regarding a transaction completed on your platform on the 14th of this month. I have been a registered ShopNest customer for several years and have completed numerous transactions without incident. I consider myself a diligent and detail-oriented consumer and have retained all relevant documentation including the original order confirmation, payment receipt, delivery confirmation, and photographic evidence which I am prepared to submit upon request. I have deliberately refrained from posting publicly about this matter as I prefer to resolve disputes through proper channels, though I reserve the right to escalate if necessary. The core issue is this: Order reference SNX-5502 for one LG 22 cubic foot French door refrigerator was delivered on the confirmed date, however upon inspection the unit delivered is a 19 cubic foot model and not the 22 cubic foot model I ordered and paid for. The price difference is approximately $340. I am requesting either an immediate replacement with the correct model or a refund of the price differential.",The customer received a 19 cubic foot LG refrigerator instead of the 22 cubic foot model ordered and paid for under order SNX-5502. The price difference between the models is approximately $340. The customer requests either a replacement with the correct model or a refund of the price difference.,"Accuracy: 10/10
+Clarity: 10/10
+Completeness: 9/10
+
+Feedback:
+The summary accurately reflects the main issue and the customer's request, with all key facts preserved. It is clear, concise, and professional. However, it omits the customer's willingness to provide documentation and their preference to resolve the issue privately before escalating, which are relevant context points.","Thank you for bringing this to our attention and for your patience. I understand how disappointing it must be to receive the incorrect refrigerator model, especially given your long history with ShopNest. We sincerely apologize for this mix-up. To resolve this, we can arrange a free replacement with the correct 22 cubic foot model or offer a refund, as per your preference. To proceed, could you please provide a photo of the received refrigerator and the product label? This will help us expedite the process. Once we receive the photo, we will arrange a pickup of the incorrect item within 2 business days and process your replacement or refund promptly. Thank you for your cooperation and for choosing to resolve this matter directly with us.","Professionalism: 9/10  
+Empathy: 9/10  
+Clarity: 9/10  
+Policy Compliance: 8/10  
+Actionability: 9/10  
+
+Feedback:  
+The response is professional, empathetic, and clear, acknowledging the customer's frustration and loyalty. It provides actionable next steps and requests the necessary documentation to proceed. However, it slightly overpromises by stating a replacement or refund will be processed ""promptly"" without specifying any standard processing times or confirming that both options are always available per company policy. A minor deduction is made for not explicitly referencing company policy regarding such cases."
+17,I already submitted a complaint about this last week. I have a ticket number somewhere but I cannot find it right now. Nobody followed up with me. I am submitting again. Same issue as before. Please look up my account and check the previous case. My order involves the headphones I ordered last month.,The customer is following up on a previous unresolved complaint regarding headphones ordered last month. They have not received a response to their initial ticket and request that their account and prior case be reviewed. The main issue concerns their order for headphones.,"Accuracy: 10/10
+Clarity: 10/10
+Completeness: 9/10
+
+Feedback:
+The summary accurately reflects the original ticket and preserves all important facts. It is clear, concise, and professional. However, it omits the detail that the customer cannot currently find their previous ticket number, which is a minor but relevant context.","Thank you for reaching out and letting us know about the ongoing issue with your headphone order. I’m sorry to hear that you haven’t received a follow-up on your previous complaint. I understand how frustrating this must be. I will review your account and previous case details to ensure we resolve this as soon as possible. If you remember or locate your ticket number later, please share it, but I will proceed with the information available. I will update you shortly with the next steps once I have checked your order status. Thank you for your patience.","Professionalism: 10/10  
+Empathy: 9/10  
+Clarity: 9/10  
+Policy Compliance: 10/10  
+Actionability: 8/10  
+
+Feedback:  
+The response is professional and empathetic, acknowledging the customer's frustration and apologizing for the lack of follow-up. The next steps are mostly clear, indicating that the agent will review the account and follow up. However, it could be improved by specifying a timeframe for the update or clarifying how the customer will be contacted, which would make the actionability stronger. No unsupported promises were made, and the response aligns with standard support policies."
+18,Your DoorDash driver was over an hour late and my food arrived completely cold. The driver never called or knocked. I want a full refund for the entire order. I ordered a burger combo and two drinks. Extremely disappointed with this service.,"The customer reports that their DoorDash order, consisting of a burger combo and two drinks, was delivered over an hour late and arrived cold. The driver did not contact the customer upon arrival. The customer is requesting a full refund for the entire order.","Accuracy: 10/10
+Clarity: 10/10
+Completeness: 9/10
+
+Feedback:
+The summary accurately reflects the key facts and preserves important details from the original ticket. It is clear, concise, and professional. However, it omits the customer's expression of extreme disappointment, which provides useful context about the severity of the complaint.","Thank you for reaching out and sharing your experience. I’m very sorry to hear about the delay and the condition of your order, as well as the lack of communication from the driver. I understand how disappointing this must have been. While ShopNest Global does not directly handle DoorDash orders, I recommend contacting DoorDash customer support through their app or website for a full refund request, as they manage delivery and payment issues. If you need any assistance with a ShopNest Global order, please let me know and I’ll be happy to help.","Professionalism: 10/10  
+Empathy: 9/10  
+Clarity: 10/10  
+Policy Compliance: 10/10  
+Actionability: 9/10  
+
+Feedback:  
+The response is professional and clearly acknowledges the customer's frustration. It explains the company's policy regarding third-party orders and directs the customer to the appropriate channel for resolution. The next steps are clear, though offering to assist further (e.g., providing DoorDash contact details) could improve actionability and empathy slightly. No unsupported promises are made."
+19,"First I just want to say I genuinely love ShopNest and have been a customer for years. Your app is intuitive, delivery is usually really fast, and the return process has always been seamless. Your support team has been incredibly helpful in the past and I have recommended this platform to pretty much everyone in my neighborhood. That said I do want to flag one issue. Order SNX-1142 for a range hood was placed nine days ago. There has been no delivery and no update whatsoever. Tracking shows it left the warehouse eight days ago and has not moved since. That is all - just hoping someone can look into it.",The customer reports that order SNX-1142 (range hood) was placed nine days ago and has not been delivered. Tracking indicates the item left the warehouse eight days ago but there have been no updates or movement since. The customer requests assistance in investigating the delivery delay.,"Accuracy: 10/10
+Clarity: 10/10
+Completeness: 10/10
+
+Feedback:
+The summary accurately reflects the original ticket, preserving all key facts about the order, tracking status, and the customer's request. The wording is clear, concise, and professional, and all relevant context is included. No important details are missing.","Thank you so much for your kind words and for being a loyal ShopNest customer. I’m truly sorry for the delay with your range hood order SNX-1142 and the lack of updates. I understand how frustrating this must be, especially given your positive experiences in the past. Since your order has been delayed for over seven days, you may be eligible for a full refund if you prefer, or we can continue to monitor the shipment and keep you updated. Additionally, you qualify for a Rs 100 voucher due to the delay. Please let me know if you’d like to proceed with a refund, replacement, or if you’d prefer to wait a little longer. I’ll also escalate this to our logistics team right away to get you a status update as soon as possible. Thank you for bringing this to our attention.","Professionalism: 10/10  
+Empathy: 10/10  
+Clarity: 9/10  
+Policy Compliance: 8/10  
+Actionability: 9/10  
+
+Feedback:  
+The response is professional, empathetic, and acknowledges the customer's loyalty and frustration. Next steps are mostly clear, offering refund, replacement, or continued monitoring, and promising escalation. However, the mention of a Rs 100 voucher and eligibility for a full refund may not be fully supported by stated company policy, which slightly impacts policy compliance. The response could be improved by explicitly stating the policy or confirming eligibility before offering compensation."
+20,my order for the blue jacket still hasnt arrived. i think i placed it last tuesday or wednesday. i dont have the order number handy but it was somewhere around $65 or $70 i think. can someone check and let me know what is going on,"The customer reports that their order for a blue jacket, placed last Tuesday or Wednesday for approximately $65-$70, has not yet arrived. They do not have the order number available and are requesting an update on the delivery status.","Accuracy: 10/10
+Clarity: 10/10
+Completeness: 10/10
+
+Feedback:
+The summary accurately reflects all key details from the original ticket, including the item, estimated order date, price range, missing order number, and the customer's request for an update. The wording is clear, concise, and professional. No important information is missing.","Thank you for reaching out and letting us know about the delay with your blue jacket order. I understand how frustrating it is to wait longer than expected. To help you quickly, could you please provide either your registered email address or phone number? This will help us locate your order without the order number. Once we have your details, we’ll check the status and update you right away. If your order is delayed by more than 3 days, you may also be eligible for a Rs 100 voucher as per our policy. Thank you for your patience, and we look forward to resolving this for you.","Professionalism: 10/10  
+Empathy: 9/10  
+Clarity: 10/10  
+Policy Compliance: 10/10  
+Actionability: 10/10  
+
+Feedback:  
+The response is polite and business-appropriate, clearly acknowledges the customer's frustration, and provides easy-to-follow next steps. It adheres to company policy by mentioning the voucher eligibility and does not make unsupported promises. The only minor area for improvement is a slightly deeper expression of empathy, but overall the response is strong and actionable."
+21,"I work in software so I have a reasonable understanding of how inventory systems work and what happened here is clearly a stock management failure on your end. Your system showed the item as in stock. I placed the order. My card was charged. A confirmation was sent. Then six hours later I received an automated cancellation email citing stock unavailability. If the item was not available your system should not have listed it as in stock - this is basic inventory hygiene. Furthermore the refund has not posted after five business days. Per your own published policy the refund SLA is three to five business days. We are now past that window. Order SNX-0032 cancelled, $249.99 not refunded. Requesting immediate escalation to your billing team.","The customer placed order SNX-0032 for an item listed as in stock, but the order was cancelled six hours later due to stock unavailability. The $249.99 refund has not been received after five business days, exceeding the stated refund SLA. The customer requests immediate escalation to the billing team to resolve the delayed refund.","Accuracy: 10/10
+Clarity: 10/10
+Completeness: 10/10
+
+Feedback:
+The summary accurately reflects the original ticket, preserving all key facts including the order process, cancellation, refund delay, and escalation request. The wording is concise, professional, and easy to understand. All major issues and context are included.","Thank you for sharing your concerns and I sincerely apologize for the inconvenience caused by this experience. I understand how frustrating it is to have your order cancelled due to a stock issue, especially after receiving confirmation and being charged. Your feedback about our inventory system is noted and will be shared with the relevant team to help prevent such issues in the future.
+
+Regarding your refund for order SNX-0032, since the standard processing window of 3-5 business days has passed, I will escalate this matter to our billing team immediately. Please allow us some time to investigate and resolve the issue. If you could provide the last four digits of your card or any transaction reference, it would help us expedite the process. We will update you as soon as we have more information. Thank you for your patience and understanding.","Professionalism: 10/10  
+Empathy: 9/10  
+Clarity: 9/10  
+Policy Compliance: 10/10  
+Actionability: 9/10  
+
+Feedback:  
+The response is professional and respectful throughout. It acknowledges the customer's frustration and validates their concerns, though a slightly stronger expression of empathy could be included. The next steps are clear: escalation to billing and a request for additional information to expedite the process. The response adheres to policy by referencing the refund SLA and taking appropriate action. Actionability is strong, but could be improved by specifying a timeframe for follow-up or resolution. No unsupported promises are made."
+22,hi I ordered a blender order number SNX-6644 and it was delivered yesterday but when I opened the box the glass jar was cracked and there was also a visible dent on the base of the unit and I tried to use it anyway but it is making a really loud grinding noise and honestly I am scared to keep using it in case it breaks further or causes an injury so I want to return it and get a replacement sent but the return window says 10 days and I want to make sure I am still within that window because I really do not want to be stuck with a broken appliance that showed up damaged right out of the box,"The customer received a damaged blender (order SNX-6644) with a cracked glass jar and a dented base, and reports that the unit makes a loud grinding noise when used. They are requesting a return and replacement and want confirmation that they are within the 10-day return window, as the item arrived damaged upon delivery.","Accuracy: 10/10
+Clarity: 10/10
+Completeness: 10/10
+
+Feedback:
+The summary accurately reflects all key details from the original ticket, including the order number, specific damages, operational issue, and the customer's request for a return and replacement. It also notes the customer's concern about the return window. The wording is clear, concise, and professional. No important information is missing.","Thank you for reaching out and sharing the details of your experience with order SNX-6644. I’m very sorry to hear that your blender arrived damaged and is not working properly. You are still within the 10-day return window, so you are eligible for a free replacement. To proceed, could you please provide a photo of the damaged blender and its packaging? This will help us arrange a pickup within 2 business days and process your replacement quickly. If you prefer a refund instead, please let me know. We want to resolve this for you as soon as possible.","Professionalism: 10/10  
+Empathy: 9/10  
+Clarity: 10/10  
+Policy Compliance: 10/10  
+Actionability: 10/10  
+
+Feedback:  
+The response is professional and business-appropriate, clearly acknowledges the customer's frustration, and provides a straightforward explanation of next steps. It follows policy by confirming eligibility and requesting supporting documentation. The instructions are actionable and easy to follow. A slightly more explicit expression of empathy could improve the response, but overall it is strong."
+23,SNX-3301. DOA unit. Need RMA issued. Escalate to L2. Already past SLA window.,The customer reports receiving a dead-on-arrival (DOA) unit for order SNX-3301 and is requesting an RMA. The issue has exceeded the SLA window and requires escalation to Level 2 support.,"Accuracy: 10/10
+Clarity: 10/10
+Completeness: 10/10
+
+Feedback:
+The summary accurately captures all key details from the original ticket, including the DOA unit, RMA request, SLA breach, and need for L2 escalation. The wording is clear, concise, and professional. No important information is missing.","Thank you for bringing this to our attention. I apologize for the inconvenience caused by receiving a dead-on-arrival (DOA) unit and for the delay in resolving your issue. I have noted that your request is past the SLA window and will escalate your case to our Level 2 support team for immediate review. In the meantime, please provide a photo of the unit if possible, as this will help us process your RMA request faster. We will update you as soon as there is progress on your case. Thank you for your patience.","Professionalism: 10/10  
+Empathy: 9/10  
+Clarity: 9/10  
+Policy Compliance: 10/10  
+Actionability: 9/10  
+
+Feedback:  
+The response is professional and acknowledges the customer's frustration. It clearly explains the escalation and requests a photo to expedite the RMA, which is actionable. The message follows standard support policies and avoids unsupported promises. Slightly more explicit next steps or timelines could improve clarity and actionability."
+24,"You know what I am just going to say it. I have never in my life had to fight this hard just to get something I already paid for. Your app promised two day delivery. It has been eight days. I have screenshots. Your chatbot gave me three completely different delivery dates. Your support email told me to contact the seller. The seller told me to contact ShopNest. You told me to contact the seller. Around and around we go. This is textbook buck-passing and it is completely unacceptable behavior from a company of your size. I have already filed a complaint with the FTC and I have spoken with a consumer rights attorney who confirmed I have grounds to pursue damages for this level of negligence. Do not for a second think I am bluffing. My only ask is simple: Order SNX-8112, Cuisinart coffee maker, either deliver it or refund me $79. That is the whole ask.","The customer reports that order SNX-8112 (Cuisinart coffee maker) has not been delivered after eight days, despite a promised two-day delivery. They have received conflicting delivery information from support channels and have been redirected between ShopNest and the seller without resolution. The customer requests either immediate delivery or a refund of $79.","Accuracy: 9/10
+Clarity: 10/10
+Completeness: 9/10
+
+Feedback:
+The summary accurately captures the main issues: delayed delivery, conflicting information, and the request for delivery or refund. It is clear and professionally worded. However, it omits the customer's mention of filing an FTC complaint and consulting a consumer rights attorney, which are important context for the escalation and seriousness of the complaint.","Thank you for sharing your experience and I sincerely apologize for the frustration and inconvenience caused by the delay and the conflicting information you’ve received. I understand how disappointing this situation has been, especially after multiple attempts to resolve it. Since your order SNX-8112 has been delayed for over 7 days, you are eligible for a full refund under our policy. I will initiate the refund of $79 right away. The refund will be processed within 5-7 business days to your original payment method. If you paid by cash on delivery, I will need your bank details to complete the transfer. You will also receive a Rs 100 voucher as compensation for the delay. If you prefer to still receive the coffee maker instead of a refund, please let me know and I will prioritize the delivery. Thank you for your patience, and again, I apologize for the inconvenience.","Professionalism: 9/10  
+Empathy: 9/10  
+Clarity: 9/10  
+Policy Compliance: 7/10  
+Actionability: 8/10  
+
+Feedback:  
+The response is professional, empathetic, and clearly outlines the next steps, including refund processing and compensation. However, it assumes eligibility for a refund and offers a voucher without confirming if this aligns with company policy. The offer to ""prioritize delivery"" is vague and may not be actionable without further details. The response would be stronger if it referenced specific policy terms and avoided unsupported promises."
+25,"Hi, my order has not arrived and it has been almost two weeks. Order number SNX-5591. I ordered a GE chest freezer which I really need for my household. The old one stopped working and my family has been managing without one since the order was placed. Tracking has not updated in over a week. Please either arrange delivery as soon as possible or process a refund. Thank you.","The customer reports that order SNX-5591, a GE chest freezer, has not been delivered after nearly two weeks. Tracking information has not updated for over a week. The customer requests either expedited delivery or a refund.","Accuracy: 9/10
+Clarity: 10/10
+Completeness: 9/10
+
+Feedback:
+The summary accurately captures the main issue, order details, and the customer's request for delivery or refund. It is clear and concise. However, it omits the context that the customer’s old freezer stopped working and the family has been without one, which adds urgency to the request. Including this context would improve completeness.","Thank you for reaching out and sharing your concerns. I’m very sorry for the inconvenience caused by the delay, especially given your urgent need for the freezer. Since your order SNX-5591 has been delayed for almost two weeks and tracking hasn’t updated, you are eligible for a full refund as per our policy. Please confirm if you would like to proceed with the refund or if you prefer us to try and expedite the delivery. If you choose a refund and paid by cash on delivery, kindly provide your bank details for the transfer. Additionally, you will receive a Rs 100 voucher for the delay. Let us know how you wish to proceed, and we will prioritize your request.","Professionalism: 9/10  
+Empathy: 9/10  
+Clarity: 9/10  
+Policy Compliance: 8/10  
+Actionability: 9/10  
+
+Feedback:  
+The response is polite, acknowledges the customer's frustration, and clearly outlines the options available. It asks the customer to confirm their preferred resolution and provides instructions for a refund if needed. However, the mention of a Rs 100 voucher is not supported by the customer’s request or referenced policy, which slightly impacts policy compliance. The next steps are clear and actionable."
+26,"Hi, just wanted to check on the status of my order SNX-9910. I placed it three days ago and the app still shows processing. No urgency, just wanted to make sure everything is moving along. Thanks.","The customer is inquiring about the status of order SNX-9910, which was placed three days ago and is still showing as ""processing"" in the app. They are requesting confirmation that the order is progressing as expected. No urgency or additional issues were mentioned.","Accuracy: 10/10
+Clarity: 10/10
+Completeness: 10/10
+
+Feedback:
+The summary accurately reflects the original ticket, preserves all important facts, and clearly communicates the customer's inquiry and lack of urgency. No key details are missing.","Thank you for reaching out and for your patience. I’ve checked your order SNX-9910, and it is currently being processed. Orders typically move to the next stage within a few days, so you should see an update soon. If there are any unexpected delays, we will notify you right away. Please let us know if you have any other questions or need further assistance.","Professionalism: 10/10  
+Empathy: 8/10  
+Clarity: 10/10  
+Policy Compliance: 10/10  
+Actionability: 8/10  
+
+Feedback:  
+The response is polite and professional, directly addresses the customer's inquiry, and reassures them about the order status. Empathy is present but could be slightly warmer by more directly acknowledging the customer's desire for reassurance. The next steps are clear, though offering a specific timeframe or instructions for follow-up would improve actionability. The response adheres to standard policy and avoids unsupported promises."
+27,"Hello, quick question - what is your standard return window for electronics? I bought a pair of headphones last week and I am thinking about returning them but wanted to confirm how many days I have before checking in store. Thanks in advance.","The customer is inquiring about the standard return window for electronics after purchasing headphones last week. They want to confirm how many days they have to return the item before visiting the store. No issues with order, payment, delivery, or refund have been reported.","Accuracy: 10/10
+Clarity: 10/10
+Completeness: 10/10
+
+Feedback:
+The summary accurately reflects the original ticket, preserves all important facts, and clearly states the customer's inquiry. It is concise, professional, and includes all relevant context without omitting key details.","Thank you for reaching out. Our standard return window for electronics is 10 days from the date of delivery. Since you purchased your headphones last week, you are still within the eligible period to request a return. If you decide to proceed, please let us know and we will guide you through the next steps. If you have any other questions, feel free to ask.","Professionalism: 10/10  
+Empathy: 8/10  
+Clarity: 10/10  
+Policy Compliance: 10/10  
+Actionability: 9/10  
+
+Feedback:  
+The response is polite and professional, clearly states the return policy, and reassures the customer about their eligibility. It could show a bit more empathy by directly acknowledging the customer's need for reassurance or possible concerns about the return process. The next steps are offered but could be more specific (e.g., mentioning whether returns can be done in-store or online). No unsupported promises are made, and the policy is correctly stated."
+28,Hi there. I received my order SNX-7823 today and everything looks great. I just noticed the invoice in the box shows a different price than what I was charged at checkout. The difference is only a couple of dollars but wanted to flag it just in case. Could someone take a look when you get a chance? No rush.,"The customer received order SNX-7823 and noticed that the invoice included in the box shows a different price than what was charged at checkout, with a small difference of a few dollars. They are requesting a review of the pricing discrepancy. No urgent action is requested.","Accuracy: 10/10
+Clarity: 10/10
+Completeness: 10/10
+
+Feedback:
+The summary accurately reflects the original ticket, preserving all key facts including the order number, the nature and amount of the discrepancy, and the customer's non-urgent tone. The wording is clear, concise, and professional, and all relevant context is included.","Thank you for bringing this to our attention and for your understanding. We appreciate you flagging the price difference on your invoice for order SNX-7823. To help us look into this, could you please share a clear photo of the invoice showing the price? Once we receive it, we’ll review the details and update you with our findings. If any adjustment is needed, we’ll make sure to resolve it promptly. Thank you for your patience and for shopping with ShopNest Global.","Professionalism: 10/10  
+Empathy: 9/10  
+Clarity: 10/10  
+Policy Compliance: 10/10  
+Actionability: 10/10  
+
+Feedback:  
+The response is polite, professional, and thanks the customer for their understanding. It acknowledges the issue and requests a photo of the invoice, making the next steps clear and actionable. The message avoids unsupported promises and aligns with standard support procedures. A slightly warmer acknowledgment of the customer's attention to detail could improve empathy."
+29,"Hey, I placed an order yesterday evening - order number SNX-6651 - and I realized this morning I entered the wrong apartment number in my delivery address. The street and zip code are correct, just the unit number is wrong. Can this be updated before it ships? Happy to provide the correct address.","The customer placed order SNX-6651 and entered the wrong apartment number in the delivery address. They request to update the apartment number before the order ships. The street and zip code are correct, and the customer can provide the correct unit number.","Accuracy: 10/10
+Clarity: 10/10
+Completeness: 10/10
+
+Feedback:
+The summary accurately reflects the original ticket, preserving all important facts. It is clear, concise, and includes all relevant details about the order, the error, and the customer's request. No information is missing or misrepresented.","Thank you for reaching out and letting us know about the address error on your order SNX-6651. I understand how important it is for your package to arrive at the correct location. Please reply with the correct apartment number, and I will update your delivery address right away if the order has not yet shipped. If it has already been dispatched, I will coordinate with our courier partner to see if the change can still be made. I’ll keep you updated on the status as soon as I have more information. Thank you for your prompt attention to this!","Professionalism: 10/10  
+Empathy: 9/10  
+Clarity: 9/10  
+Policy Compliance: 10/10  
+Actionability: 9/10  
+
+Feedback:  
+The response is polite and professional, clearly acknowledges the customer's concern, and provides actionable next steps. It asks for the correct apartment number and explains what will happen depending on the order status. The only minor deduction is for slight vagueness about how the courier coordination will work, but overall, the response is clear and policy-compliant."
+30,"Hi, I was just checking whether my recent return has been received on your end. I shipped it back about four days ago using the prepaid label you sent. The tracking shows it was delivered to your warehouse two days ago. Just wanted to confirm the refund is being processed. Order was SNX-4430. Thanks.","The customer is inquiring about the status of their return for order SNX-4430. They shipped the item back using a prepaid label, and tracking indicates it was delivered to the warehouse two days ago. The customer wants confirmation that the refund is being processed.","Accuracy: 10/10
+Clarity: 10/10
+Completeness: 10/10
+
+Feedback:
+The summary accurately captures all key details from the original ticket, including the order number, return shipment, delivery confirmation, and the customer's request for refund status. The wording is clear, concise, and professional. No important information is missing.","Thank you for reaching out and providing the tracking update. I can confirm that your return for order SNX-4430 has been delivered to our warehouse. Your refund will be processed within 5-7 business days from the date of receipt. If you do not see the refund after this period, please let us know and we will be happy to assist further. Thank you for your patience.","Professionalism: 10/10  
+Empathy: 8/10  
+Clarity: 10/10  
+Policy Compliance: 10/10  
+Actionability: 9/10  
+
+Feedback:  
+The response is professional and clearly explains the refund process and timeline. It acknowledges the customer's update but could show a bit more empathy for any inconvenience caused. The next steps are clear and align with standard policy, though a brief apology for any wait would improve empathy. The actionability is strong, providing a clear timeframe and instructions if the refund is not received."
